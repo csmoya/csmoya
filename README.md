@@ -32,3 +32,5 @@ notes. → [openbrain.tech](https://www.openbrain.tech/)
 
 I build with Claude Code. The decisions, the evals and the thresholds that can go red are mine,
 and I publish the negative results with the same detail as the positive ones.
+
+[LinkedIn](https://www.linkedin.com/in/csmoya/) · [openbrain.tech](https://www.openbrain.tech/)
