@@ -2,8 +2,8 @@
 
 Product manager in Valencia, Spain, with 10+ years in B2B startups: last-mile delivery at
 [Citibox](https://citibox.com), sports-timing SaaS at Timingsense, and a fintech I co-founded.
-Today I work on conversational AI, and I build knowledge systems for teams and AI agents and
-measure whether they work. Most of what I know about them came from the measurements that came
+Today I work on conversational AI and build knowledge systems for teams and AI agents, measuring
+whether they work. Most of what I know about them came from the measurements that came
 out negative.
 
 #### What's here
