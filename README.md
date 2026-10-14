@@ -1,10 +1,17 @@
 ### Carlos Moya
 
-Product manager in Valencia, Spain, with 10+ years in B2B startups: last-mile delivery at
-[Citibox](https://citibox.com), sports-timing SaaS at Timingsense, and a fintech I co-founded.
-Today I work on conversational AI and build knowledge systems for teams and AI agents, measuring
-whether they work. Most of what I know about them came from the measurements that came
-out negative.
+Principal Product Manager at [Landbot](https://landbot.io), based in Valencia. I set the strategy
+and roadmap for what Landbot's AI does next. My first project there was redesigning the AI chat
+widget: RAG-based knowledge retrieval, agentic conversation flows and eval-driven quality control.
+
+Before that, 10+ years in startups: revenue and usage of a parcel-locker platform at Citibox
+(support tickets down 85%), head of product at Timingsense, and Splitfy, a group-gifting platform
+I co-founded (210K active users, €1M+ in transactions, six people). I also co-founded
+Product Beers, Valencia's largest
+product community.
+
+I also build knowledge systems for teams and AI agents and measure whether they work.
+Most of what I know about them came from the measurements that came out negative.
 
 #### What's here
 
