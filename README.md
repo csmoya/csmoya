@@ -23,9 +23,10 @@ about 1,300 notes built from calls, Slack threads and code. The repo ships the e
 example company you can run in one minute, and [ten findings](https://github.com/csmoya/open-company-brain/blob/main/docs/findings.md)
 that changed the design.
 
-**[Open-brain-framework](https://github.com/csmoya/Open-brain-framework)** — the personal version:
+**[Open Brain](https://github.com/Memory-brain/open-brain)** — the personal version:
 46 docs, 23 Claude Code skills and the Python engines behind a Markdown vault of about 10,500
-notes. → [openbrain.tech](https://www.openbrain.tech/)
+notes. It is the open method behind [MemoryBrain](https://memorybrain.ai), which puts that brain
+inside ChatGPT and Claude. → [memorybrain.ai](https://memorybrain.ai)
 
 #### Three things the measurements taught me
 
@@ -43,4 +44,4 @@ notes. → [openbrain.tech](https://www.openbrain.tech/)
 I build with Claude Code. The decisions, the evals and the thresholds that can go red are mine,
 and I publish the negative results with the same detail as the positive ones.
 
-[LinkedIn](https://www.linkedin.com/in/csmoya/) · [openbrain.tech](https://www.openbrain.tech/)
+[LinkedIn](https://www.linkedin.com/in/csmoya/) · [memorybrain.ai](https://memorybrain.ai) · [Memory-brain on GitHub](https://github.com/Memory-brain)
