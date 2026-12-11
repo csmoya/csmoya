@@ -28,16 +28,30 @@ that changed the design.
 notes. It is the open method behind [MemoryBrain](https://memorybrain.ai), which puts that brain
 inside ChatGPT and Claude. → [memorybrain.ai](https://memorybrain.ai)
 
+**[open-harness-code](https://github.com/csmoya/open-harness-code)** — a quality harness for
+Node.js code written by AI agents and for the MCP servers they build: complexity and CRAP
+ratchets, mutation testing on what changed, tool-discovery and retrieval gates, and QA scenarios
+that run real Claude and are judged by deterministic checks.
+
+**[open-harness-GEO](https://github.com/csmoya/open-harness-GEO)** — a test suite for being cited
+by AI search: zero-dependency Python checks that keep a static site readable, quotable and
+attributable by answer engines, and block a publish that would ship less site than is live.
+
+Both harnesses are the generic versions of the ones I run before every deploy of MemoryBrain;
+the code there has its own history, and these repos keep only the engine and fictional examples.
+
 #### Three things the measurements taught me
 
-- **A field empty in 0 of 171 decisions wasn't a discipline problem.** It was incomputable: forty
+- **A field empty in 0 of 171 decisions wasn't a discipline problem.** ([finding 1](https://github.com/csmoya/open-company-brain/blob/main/docs/findings.md#1-a-mechanism-built-on-a-field-nobody-could-fill)) It was incomputable: forty
   decisions shared one capture date, so none could "supersede" another. The fix was a second clock
   (when it happened vs. when it was written), not a reminder to fill it in.
 - **Graph expansion looked like +23 pp of recall. It was +4.** The signal had been evaluated
   against the same log it was learned from. Re-measured leaving one session out, the graph
   barely helped; query expansion held at +16.9 pp (95% CI +7.8 to +26.5).
+  ([finding 4](https://github.com/csmoya/open-company-brain/blob/main/docs/findings.md#4-the-graph-looked-like-23-pp-of-recall-it-was-4))
 - **My first test suite could not fail.** Reintroducing real bugs, two of three mutations
   passed. Now no test counts until it has been seen failing on the bug it claims to cover.
+  ([finding 6](https://github.com/csmoya/open-company-brain/blob/main/docs/findings.md#6-the-first-test-suite-could-not-fail))
 
 #### How I work
 
