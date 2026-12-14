@@ -28,17 +28,17 @@ that changed the design.
 notes. It is the open method behind [MemoryBrain](https://memorybrain.ai), which puts that brain
 inside ChatGPT and Claude. → [memorybrain.ai](https://memorybrain.ai)
 
-**[open-harness-code](https://github.com/csmoya/open-harness-code)** — a quality harness for
-Node.js code written by AI agents and for the MCP servers they build: complexity and CRAP
-ratchets, mutation testing on what changed, tool-discovery and retrieval gates, and QA scenarios
-that run real Claude and are judged by deterministic checks.
+**[How I build with AI](https://github.com/csmoya/how-i-build-with-ai)** — how I ship an MCP server
+that Claude mostly wrote without it breaking: every promise has a test that fails when it breaks,
+every push stops if something got riskier, and real usage says what to build next. It runs on a
+fictional server, with a [demo you can break in the browser](https://csmoya.github.io/how-i-build-with-ai/).
 
-**[open-harness-GEO](https://github.com/csmoya/open-harness-GEO)** — a test suite for being cited
-by AI search: zero-dependency Python checks that keep a static site readable, quotable and
-attributable by answer engines, and block a publish that would ship less site than is live.
+**[Stay cited by AI search](https://github.com/csmoya/stay-cited-by-ai-search)** — keep a site
+quoted in ChatGPT, Perplexity and Google's AI answers: zero-dependency Python checks that stop a
+publish which would make pages unquotable, undated, unattributed or gone.
 
-Both harnesses are the generic versions of the ones I run before every deploy of MemoryBrain;
-the code there has its own history, and these repos keep only the engine and fictional examples.
+Both are the open versions of what I run before every deploy of MemoryBrain; the code there has
+its own history, and these repos keep only the engine and fictional examples.
 
 #### Three things the measurements taught me
 
