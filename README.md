@@ -13,6 +13,10 @@ product community.
 I also build knowledge systems for teams and AI agents and measure whether they work.
 Most of what I know about them came from the measurements that came out negative.
 
+**In 30 seconds:** I ship a product, [Memory Brain](https://memorybrain.ai), with Claude Code writing most of the
+code. The repos below are how I keep that honest: checks that go red, findings I publish when they go against me, and
+fictional examples you can run in a minute.
+
 #### What's here
 
 **[open-company-brain](https://github.com/csmoya/open-company-brain)** — a company's shared
@@ -25,8 +29,9 @@ that changed the design.
 
 **[Open Brain](https://github.com/Memory-brain/open-brain)** — the personal version:
 46 docs, 23 Claude Code skills and the Python engines behind a Markdown vault of about 10,500
-notes. It is the open method behind [MemoryBrain](https://memorybrain.ai), which puts that brain
-inside ChatGPT and Claude. → [memorybrain.ai](https://memorybrain.ai)
+notes. It is the open method behind [Memory Brain](https://memorybrain.ai), which puts that brain
+inside ChatGPT and Claude. [Memory Brain for Obsidian](https://github.com/csmoya/memorybrain-obsidian-plugin) brings it
+back into your vault as Markdown, synced both ways.
 
 **[How I build with AI](https://github.com/csmoya/how-i-build-with-ai)** — how I ship an MCP server
 that Claude mostly wrote without it breaking: every promise has a test that fails when it breaks,
@@ -37,8 +42,8 @@ fictional server, with a [demo you can break in the browser](https://csmoya.gith
 quoted in ChatGPT, Perplexity and Google's AI answers: zero-dependency Python checks that stop a
 publish which would make pages unquotable, undated, unattributed or gone.
 
-Both are the open versions of what I run before every deploy of MemoryBrain; the code there has
-its own history, and these repos keep only the engine and fictional examples.
+These two are the open versions of what I run before every deploy of Memory Brain. Its code stays
+private; these repos keep the engine and fictional examples.
 
 #### Three things the measurements taught me
 
